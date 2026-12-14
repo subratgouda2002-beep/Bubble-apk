@@ -1,0 +1,6 @@
+{
+  "name": "Bubbloza",
+  "description": "Colorful 500-level bubble shooter adventure with 10 worlds, 15 special bubbles, 10 boss battles, power-ups, missions, achievements, and rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
